@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reflections</title>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="main.js" defer></script>
+</head>
+
+<body>
+  <header>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="assignments.html">Assignments</a>
+      <a href="activities.html">Activities</a>
+      <a href="reflections.html">Reflections</a>
+      <a href="favourites.html">Favourite Websites</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Reflections</h1>
+    <p class="muted">
+      Search by keyword (e.g., agile, waterfall, open source) or use the filters. Click any card to open the PDF.
+    </p>
+
+    <section class="card reflections-controls">
+      <div class="controls">
+        <input id="lectureSearch" type="text" placeholder="Search lectures..." aria-label="Search lectures" />
+
+        <div class="filters" role="group" aria-label="Lecture filters">
+          <button class="chip active" data-filter="all" type="button">All</button>
+          <button class="chip" data-filter="oct" type="button">October</button>
+          <button class="chip" data-filter="nov" type="button">November</button>
+          <button class="chip" data-filter="dec" type="button">December</button>
+
+          <button class="chip" data-filter="fundamentals" type="button">Fundamentals</button>
+          <button class="chip" data-filter="program" type="button">Program/Portfolio</button>
+          <button class="chip" data-filter="waterfall" type="button">Waterfall</button>
+          <button class="chip" data-filter="agile" type="button">Agile/Scrum</button>
+          <button class="chip" data-filter="opensource" type="button">Open Source</button>
+          <button class="chip" data-filter="tools" type="button">Tools</button>
+        </div>
+
+        <p id="resultsCount" class="muted small"></p>
+      </div>
+    </section>
+
+    <section class="grid" id="lectureGrid">
+
+      <article class="lecture-card" data-tags="all oct fundamentals">
+        <h2>Lecture 01</h2>
+        <p class="meta">Sunday • 12/10/2025</p>
+        <p class="title">Introduction to Project Management</p>
+        <a class="file-link" href="assets/reflections/lecture-01-2025-10-12.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all oct fundamentals">
+        <h2>Lecture 02</h2>
+        <p class="meta">Tuesday • 14/10/2025</p>
+        <p class="title">Project Management Fundamentals</p>
+        <a class="file-link" href="assets/reflections/lecture-02-2025-10-14.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all oct fundamentals">
+        <h2>Lecture 03</h2>
+        <p class="meta">Thursday • 16/10/2025</p>
+        <p class="title">Project Management Knowledge Areas</p>
+        <a class="file-link" href="assets/reflections/lecture-03-2025-10-16.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all oct program">
+        <h2>Lecture 04</h2>
+        <p class="meta">Sunday • 19/10/2025</p>
+        <p class="title">Program & Portfolio Management</p>
+        <a class="file-link" href="assets/reflections/lecture-04-2025-10-19.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all oct fundamentals">
+        <h2>Lecture 05</h2>
+        <p class="meta">Tuesday • 21/10/2025</p>
+        <p class="title">Systems Approach & Organizational Culture</p>
+        <a class="file-link" href="assets/reflections/lecture-05-2025-10-21.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all oct waterfall">
+        <h2>Lecture 06</h2>
+        <p class="meta">Thursday • 23/10/2025</p>
+        <p class="title">Waterfall Model</p>
+        <a class="file-link" href="assets/reflections/lecture-06-2025-10-23.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all oct fundamentals">
+        <h2>Lecture 07</h2>
+        <p class="meta">Sunday • 26/10/2025</p>
+        <p class="title">Project & Product Life Cycles</p>
+        <a class="file-link" href="assets/reflections/lecture-07-2025-10-26.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all oct tools">
+        <h2>Lecture 09</h2>
+        <p class="meta">Thursday • 30/10/2025</p>
+        <p class="title">Open vs Closed Source + Enterprise Tools</p>
+        <a class="file-link" href="assets/reflections/lecture-09-2025-10-30.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all nov agile">
+        <h2>Lecture 10</h2>
+        <p class="meta">Sunday • 09/11/2025</p>
+        <p class="title">Agile Overview & Scrum Basics</p>
+        <a class="file-link" href="assets/reflections/lecture-10-2025-11-09.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all nov agile">
+        <h2>Lecture 11</h2>
+        <p class="meta">Tuesday • 11/11/2025</p>
+        <p class="title">Agile: Advantages & Limitations</p>
+        <a class="file-link" href="assets/reflections/lecture-11-2025-11-11.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all nov tools">
+        <h2>Lecture 12</h2>
+        <p class="meta">Thursday • 13/11/2025</p>
+        <p class="title">Flowcharts & Process Thinking</p>
+        <a class="file-link" href="assets/reflections/lecture-12-2025-11-13.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all nov fundamentals">
+        <h2>Lecture 13</h2>
+        <p class="meta">Sunday • 16/11/2025</p>
+        <p class="title">Real-World Project Impact</p>
+        <a class="file-link" href="assets/reflections/lecture-13-2025-11-16.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all nov fundamentals">
+        <h2>Lecture 14</h2>
+        <p class="meta">Thursday • 20/11/2025</p>
+        <p class="title">Course Wrap-Up & Learning Summary</p>
+        <a class="file-link" href="assets/reflections/lecture-14-2025-11-20.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all dec fundamentals">
+        <h2>Lecture 19</h2>
+        <p class="meta">Tuesday • 02/12/2025</p>
+        <p class="title">Lecture Reflection (PDF)</p>
+        <a class="file-link" href="assets/reflections/lecture-19-2025-12-02.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all dec fundamentals">
+        <h2>Lecture 20</h2>
+        <p class="meta">Thursday • 04/12/2025</p>
+        <p class="title">Lecture Reflection (PDF)</p>
+        <a class="file-link" href="assets/reflections/lecture-20-2025-12-04.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all dec fundamentals">
+        <h2>Lecture 21</h2>
+        <p class="meta">Sunday • 07/12/2025</p>
+        <p class="title">Lecture Reflection (PDF)</p>
+        <a class="file-link" href="assets/reflections/lecture-21-2025-12-07.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all dec fundamentals">
+        <h2>Lecture 22</h2>
+        <p class="meta">Tuesday • 09/12/2025</p>
+        <p class="title">Lecture Reflection (PDF)</p>
+        <a class="file-link" href="assets/reflections/lecture-22-2025-12-09.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all dec fundamentals">
+        <h2>Lecture 23</h2>
+        <p class="meta">Thursday • 11/12/2025</p>
+        <p class="title">Lecture Reflection (PDF)</p>
+        <a class="file-link" href="assets/reflections/lecture-23-2025-12-11.pdf" target="_blank">Open PDF</a>
+      </article>
+
+      <article class="lecture-card" data-tags="all dec fundamentals">
+        <h2>Lecture 24</h2>
+        <p class="meta">December 2025</p>
+        <p class="title">Lecture Reflection (PDF)</p>
+        <a class="file-link" href="assets/reflections/lecture-24-2025.pdf" target="_blank">Open PDF</a>
+      </article>
+
+    </section>
+  </main>
+
+  <footer>© Bana Al-Shinnawi</footer>
+</body>
+</html>
